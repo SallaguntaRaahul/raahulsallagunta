@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi 👋, I'm Raahul Sallagunta</h1>
+<h1 align="center">Hi 👋, I'm Raahul</h1>
 
 <h3 align="center">
   Software Engineer | Full-Stack • AI Engineering • Distributed Systems
